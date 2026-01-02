@@ -1,0 +1,28 @@
+{
+  "name": "Remove BG",
+  "id": "738992712906748191",
+  "api": "1.0.0",
+  "main": "dist/code.js",
+  "ui": "dist/ui.html",
+  "editorType": ["jsdesign"],
+  "menu": [
+    {
+      "name": "Run",
+      "command": "removebgfunc"
+    },
+    {
+      "separator": true
+    },
+    {
+      "name": "Set API Key",
+      "command": "removebgkey"
+    }
+  ],
+  "networkAccess": {
+    "allowedDomains": [
+      "https://remove.bg",
+      "https://api.remove.bg",
+      "https://api.remove.bg/v1.0/removebg"
+    ]
+  }
+}
